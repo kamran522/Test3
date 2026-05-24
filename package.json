@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-grok-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot powered by xAI Grok — replies in Roman Balochi & Roman Urdu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
